@@ -1,5 +1,0 @@
-boosted trees vs,mean loss diff,DM stat,reading
-Naive: 2019 relative PTR carried forward,0.0015,0.4545,no significant difference
-OLS,-0.0136,-6.3271,model significantly better
-Ridge,-0.0136,-6.3312,model significantly better
-Random forest,-0.0064,-4.0069,model significantly better
