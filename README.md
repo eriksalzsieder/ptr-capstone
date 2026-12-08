@@ -31,23 +31,23 @@ AI for Finance capstone project (Type B: replication).
 ## How to run
 
 **Google Colab (recommended):**
-1. Open `PTR_Vogt_replication_Germany.ipynb` in Colab.
+1. Open the notebook directly in Colab:
+   https://colab.research.google.com/github/eriksalzsieder/ptr-capstone/blob/main/PTR_Vogt_replication_Germany.ipynb
 2. Runtime → Run all.
-3. When asked, upload `JSTdatasetR6.xlsx` (from https://www.macrohistory.net/data/).
 
-The German county data (about 4 MB) is downloaded automatically from the authors' GitHub repository with a sparse
-`git` checkout. A full run takes about 15 minutes. All tables are saved to `tables/` and all figures to `figures/`.
+Nothing needs to be uploaded. The JST file is downloaded from `data/JSTdatasetR6.xlsx` in this repository, and the
+German county data (about 4 MB) from the authors' GitHub repository with a sparse `git` checkout. A full run takes about 15 minutes. All tables are saved to `tables/` and all figures to `figures/`.
 Every random step uses the seed 42, so the numbers are identical on every run.
 
-**Locally:** `pip install -r requirements.txt`, put `JSTdatasetR6.xlsx` in the same folder, and run the notebook
-(`git` must be installed). To use an existing clone of the AHS repository, set the environment variable `AHS_LOCAL`
+**Locally:** `pip install -r requirements.txt` and run the notebook (`git` must be installed). The data files are
+downloaded the same way as in Colab. To use an existing clone of the AHS repository, set the environment variable `AHS_LOCAL`
 to its path.
 
 ## Data
 
 | Data | Source | Used for |
 |---|---|---|
-| Jordà-Schularick-Taylor Macrohistory Database, Release 6 (`JSTdatasetR6.xlsx`) | https://www.macrohistory.net/data/ | Replication (16 countries with rent data, 1870–2019) |
+| Jordà-Schularick-Taylor Macrohistory Database, Release 6 (`data/JSTdatasetR6.xlsx`, a copy of the file from https://www.macrohistory.net/data/) | https://www.macrohistory.net/data/ | Replication (16 countries with rent data, 1870–2019) |
 | AHS residential price and rent indices, county level, 2026 edition | https://github.com/Ahlfeldt/AHS2023-toolkit (`APPLICATIONS/DATA/OUTPUT/2026`) | German extension |
 | Postcode covariates (income 2005, distance to CBD), settlement types, postcode–county crosswalk, postcode population | same repository (`APPLICATIONS/DATA/INPUT`, `APPLICATIONS/XWALKS`) | German extension |
 
@@ -72,6 +72,7 @@ indices*, Regional Science and Urban Economics 98, https://doi.org/10.1016/j.reg
 |---|---|
 | `PTR_Vogt_replication_Germany.ipynb` | The full analysis, commented, runs top to bottom |
 | `requirements.txt` | Python packages |
+| `data/JSTdatasetR6.xlsx` | JST Macrohistory Database, Release 6 (input data) |
 | `tables/` | Every table in the report (CSV), created by the notebook |
 | `figures/` | Every figure in the report (PNG), created by the notebook |
 
