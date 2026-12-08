@@ -1,0 +1,7 @@
+,R2
+"Raw features (no country standardisation), test countries",0.306
+"5-fold CV, shuffled years (paper)",0.585
+"5-fold CV, whole countries per fold",0.138
+"Real-time features, train <1980, test 1980-2019: boosted trees",-0.399
+"Real-time features, train <1980, test 1980-2019: OLS",-0.68
+Naive: country's average PTR before 1980,-0.228

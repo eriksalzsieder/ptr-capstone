@@ -1,0 +1,5 @@
+signal,mean %/yr,vol %,Sharpe (rf=0),t-stat (Newey-West),max drawdown %,hit rate %
+ML mispricing,7.63,4.85,1.57,4.41,-1.69,90.91
+"ML mispricing, cluster-neutral",7.29,4.05,1.8,5.39,-0.22,90.91
+Naive value (PTR),13.06,6.34,2.06,5.59,0.0,100.0
+"Naive value, cluster-neutral",13.24,6.51,2.03,5.56,0.0,100.0

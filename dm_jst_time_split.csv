@@ -1,0 +1,3 @@
+comparison,mean loss diff,DM stat,reading
+Boosted trees vs naive (country average before 1980),13.941,0.681,no significant difference
+Boosted trees vs OLS,-26.106,-2.574,model significantly better
