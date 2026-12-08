@@ -1,9 +1,0 @@
-,importance (ours),importance (paper),permutation (drop in test R2),permutation std
-Rent growth variance,0.297,0.06,0.399,0.065
-"Real price growth, 20y (%/yr)",0.256,0.32,0.086,0.036
-Wage growth variance,0.15,0.07,0.022,0.023
-Trend-adjusted price variance,0.095,0.3,0.029,0.025
-"Real rent growth, 20y (%/yr)",0.07,0.09,0.02,0.011
-Bill rate (%),0.058,0.05,0.056,0.014
-"Real price growth, 5y (%/yr)",0.039,,0.017,0.011
-Dividend yield (%),0.036,0.05,0.026,0.01
