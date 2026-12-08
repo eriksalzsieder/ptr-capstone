@@ -1,9 +1,0 @@
-model,fit time (s),in-sample R2,5-fold CV R2 (shuffled),test R2 (unseen countries),test RMSE,test MAE,paper test R2
-Boosted trees (paper's settings),1.267,0.864,0.581,0.245,8.067,6.757,0.48
-"Boosted trees (tuned, shuffled CV)",1.605,0.999,0.684,0.054,9.028,7.261,
-"Boosted trees (tuned, country CV)",0.23,0.48,0.362,0.299,7.771,6.729,
-Random forest,0.688,0.849,0.572,0.255,8.013,6.559,0.42
-Neural net (MLP),0.28,0.421,0.029,0.372,7.359,6.148,0.4
-OLS,0.001,0.22,0.187,0.321,7.651,6.52,0.04
-Ridge,0.003,0.22,0.189,0.32,7.655,6.521,
-Lasso,0.018,0.217,0.184,0.316,7.677,6.559,
