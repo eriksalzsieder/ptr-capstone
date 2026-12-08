@@ -1,0 +1,9 @@
+,impurity (all years),permutation (drop in 2020-25 R2),permutation std
+Log median income (2005),0.336,0.768,0.018
+"Price growth, 5y (rel.)",0.318,0.346,0.018
+Income P80/P20 (2005),0.107,0.187,0.013
+Distance to CBD (km),0.084,0.118,0.006
+Log population,0.086,0.064,0.004
+"Rent growth, 5y (rel.)",0.026,0.051,0.005
+Trend-adj. price variance (rel.),0.037,0.038,0.003
+Rent growth variance (rel.),0.006,0.001,0.001

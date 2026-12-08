@@ -1,0 +1,6 @@
+cluster,counties,median_income_eur,income_P80_P20,median_population,dist_cbd_km,price_growth_pct,rent_growth_pct,median_PTR_2025,examples
+1,65,1438.97,3.63,174637.0,26.51,4.87,2.71,22.37,"Duisburg (city), district around Lünen, Erzgebirgskreis"
+2,54,1382.89,4.91,139549.5,26.34,6.29,4.34,25.5,"Bautzen, district around Lingen (Ems), district around Güstrow"
+3,82,1857.63,2.8,101119.5,10.45,4.85,3.65,24.7,"Chemnitz (city), Hagen (city), Erfurt (city)"
+4,95,1872.19,2.96,294718.5,16.94,5.36,3.89,25.99,"Berlin (city), Hamburg (city), München (city)"
+5,105,1725.38,3.35,126974.5,31.45,6.59,4.65,25.12,"district around Aalen, district around Bad Vilbel, district around Arnsberg"
