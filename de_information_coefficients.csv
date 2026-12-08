@@ -1,5 +1,0 @@
-signal,horizon,mean,std,count,t-stat (simple),t-stat (Newey-West)
-mispricing,fwd1,-0.114,0.128,11,-2.954,-2.476
-mispricing,fwd3,-0.199,0.199,9,-2.996,-2.1
-value,fwd1,-0.22,0.18,11,-4.044,-3.287
-value,fwd3,-0.302,0.31,9,-2.928,-2.048
