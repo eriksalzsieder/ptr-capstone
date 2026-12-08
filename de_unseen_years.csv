@@ -1,7 +1,0 @@
-model,test R2 2020-2025,test RMSE,test MAE
-Boosted trees (paper's settings),0.375,0.192,0.153
-Random forest,0.266,0.208,0.16
-OLS,0.145,0.225,0.176
-Ridge,0.145,0.225,0.176
-Lasso,0.108,0.23,0.181
-Naive: 2019 relative PTR carried forward,0.401,0.188,0.139
